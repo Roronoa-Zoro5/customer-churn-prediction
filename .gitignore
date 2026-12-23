@@ -3,3 +3,8 @@ notebooks/catboost_info
 .vscode/
 pracice.ipynb
 practice_py.py 
+
+## csv files too 
+.csv
+notebooks/.csv
+data/
